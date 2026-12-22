@@ -20,7 +20,7 @@
 
     <article id="zh-body">
       <p>本政策说明 iOS 应用 CueVideo（商店名称 CueVideo: Teleprompter Camera）如何处理信息。开发者没有自己的服务器，不会接收你的视频、录音或人脸数据。</p>
-      <p>生效日期：2026年10月22日。</p>
+      <p>生效日期：2026年12月22日。</p>
 
       <h2>我们不收集的内容</h2>
       <ul>
@@ -59,10 +59,10 @@
       <p>连接蓝牙麦克风时，系统会改用该麦克风录音。应用不扫描周围设备清单，不读取蓝牙联系人，也不把设备标识上传。</p>
 
       <h2>购买</h2>
-      <p>新安装后有 3 天免费试用。试用结束后，继续录制需要一次性内购解锁。付款由 Apple 处理。开发者看不到你的信用卡号、账单地址或 Apple ID 密码，只能从 Apple 得知这项解锁是否已购买。</p>
+      <p>这一版可以免费使用，没有内购，也不处理付款。开发者收不到付款信息。</p>
 
       <h2>保存在本机的内容</h2>
-      <p>稿子、拍摄设置和试用起始时间保存在这台设备上，用于让应用能继续工作。这些内容不会上传。</p>
+      <p>稿子、拍摄设置，以及这台设备在免费期间用过本应用的记录，保存在这台设备上，用于让应用能继续工作。这些内容不会上传。</p>
 
       <h2>儿童</h2>
       <p>本应用不面向 13 岁以下儿童，也不会明知地收集儿童的个人信息。</p>
@@ -76,7 +76,7 @@
 
     <article id="en-body" hidden>
       <p>This policy explains how the iOS app CueVideo (App Store name CueVideo: Teleprompter Camera) handles information. The developer does not run a server that receives your videos, recordings, or face data.</p>
-      <p>Effective date: October 22, 2026.</p>
+      <p>Effective date: December 22, 2026.</p>
 
       <h2>What we do not collect</h2>
       <ul>
@@ -115,10 +115,10 @@
       <p>When a Bluetooth microphone is connected, the system uses it for the recording. The app does not scan a list of nearby devices, read Bluetooth contacts, or upload a device identifier.</p>
 
       <h2>Purchases</h2>
-      <p>A new install includes a 3-day free trial. After that, recording requires a one-time in-app purchase. Apple processes the payment. The developer never sees your card number, billing address, or Apple ID password, and only learns from Apple whether the unlock has been purchased.</p>
+      <p>This version is free to use. There is no in-app purchase, and no payment is processed. The developer does not receive payment information.</p>
 
       <h2>What stays on the device</h2>
-      <p>Scripts, camera settings, and the trial start time stay on the device so the app can keep working. They are not uploaded.</p>
+      <p>Scripts, camera settings, and a note that this device used the app while it was free stay on the device so the app can keep working. They are not uploaded.</p>
 
       <h2>Children</h2>
       <p>The app is not directed at children under 13, and it does not knowingly collect personal information from children.</p>
@@ -143,7 +143,7 @@
       en.classList.toggle("on", english);
       document.documentElement.lang = english ? "en" : "zh-Hans";
       document.getElementById("title").textContent = english ? "Privacy policy" : "隐私政策";
-      document.getElementById("updated").textContent = english ? "Effective October 22, 2026" : "生效日期：2026年10月22日";
+      document.getElementById("updated").textContent = english ? "Effective December 22, 2026" : "生效日期：2026年12月22日";
       history.replaceState(null, "", english ? "#en" : "#zh");
     }
     zh.onclick = () => setLang("zh");
